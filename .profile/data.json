@@ -1,5 +1,5 @@
 {
- "key": "bcd2e211",
+ "key": "6345c6b0",
  "stars": 3,
  "contributions": 161,
  "repos": 14,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
