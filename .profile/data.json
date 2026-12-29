@@ -1,5 +1,5 @@
 {
- "key": "78a9008c",
+ "key": "40f9858d",
  "stars": 3,
  "contributions": 160,
  "repos": 15,
@@ -189,21 +189,21 @@
    "topics": []
   },
   {
+   "name": "CPyla",
+   "url": "https://github.com/kittenello/CPyla",
+   "text": "High-performance C++ rewrite of PylaAI with improved computer vision and gameplay automation.",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
    "name": "Discord-Crasher",
    "url": "https://github.com/kittenello/Discord-Crasher",
    "text": "234",
    "fork": false,
    "stars": 1,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "CPyla",
-   "url": "https://github.com/kittenello/CPyla",
-   "text": "High-performance C++ rewrite of PylaAI with improved computer vision and gameplay automation.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
